@@ -1,0 +1,2 @@
+detik.com##div#container-popup
+detik.com##.float-vid__content
